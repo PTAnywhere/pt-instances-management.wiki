@@ -2,5 +2,5 @@ Useful commands for Docker:
 
 * Delete stopped non-data containers (to test!):
 ```
-$ docker ps -a | awk '{ print $1,$2 }' | grep " packettracer " | awk '{print $1 }' | xargs -I {} docker rm {}
+$ docker ps -a | awk '{ print $1,$2 }' | grep "packettracer$" | awk '{print $1 }' | xargs -I {} docker rm {}
 ```
